@@ -1,0 +1,17 @@
+.DS_Store
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+.idea/
+.build/
+.swiftpm/
+*.sqlite*
+*.db
+*.xcarchive/
+*.xcresult/
+.env*
+*.p12
+*.mobileprovision
+*.作成元.txt
